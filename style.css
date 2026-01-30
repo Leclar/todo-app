@@ -1,0 +1,109 @@
+.task.done {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;  /* по горизонтали */
+  align-items: center;      /* по вертикали */
+  background: #ffffff;
+}
+
+.app {
+  width: 100%;
+  max-width: 500px;
+  background: #dfdfdf;
+  padding: 24px 28px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+#form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+#taskInput {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #000000;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+#taskInput:focus {
+  outline: none;
+  border-color: #298dff;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.15);
+}
+
+#form button {
+  padding: 0 16px;
+  border: none;
+  border-radius: 6px;
+  background: #117cc4;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+#form button:hover {
+  background: #2563eb;
+}
+#list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  background: #f9fafb;
+}
+
+.task label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.task.done {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.task .delete {
+  border: none;
+  border-radius: 6px;
+  padding: 4px 10px;
+  font-size: 12px;
+  cursor: pointer;
+  background: #fee2e2;
+  color: #b91c1c;
+  transition: background 0.15s ease;
+}
+
+.task .delete:hover {
+  background: #fecaca;
+}
